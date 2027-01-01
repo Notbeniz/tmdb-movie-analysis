@@ -1,7 +1,7 @@
-import pandas as pd
+from data_loader import load_data
 import matplotlib.pyplot as plt
 
-df = pd.read_csv('data/tmdb_5000_movies.csv')
+df = load_data()
 
 filtered_df = df[(df['budget'] > 0) & (df['vote_count'] > 0)]
 
